@@ -2,7 +2,6 @@ CloudFront with AWS Application Load Balancer (ALB) using aluru.site
 📌 Project Overview
 
 This project demonstrates how to use Amazon CloudFront as a Content Delivery Network (CDN) in front of an AWS Application Load Balancer (ALB) to improve website performance, reduce latency, and securely deliver content to global users.
-
 The project was inspired by the tutorial “CloudFront with AWS Application Load Balancer” by AWS Avinash Reddy, and was implemented as a hands-on DevOps learning project.
 
 🚀 Architecture
